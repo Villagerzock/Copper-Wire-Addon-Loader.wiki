@@ -17,6 +17,11 @@ Events are essentially function tags that will run on special Occasions
 **`Macros: playername`**
 **`Ran As: Player who Joined`**
 **`Ran At: Position of Player`**
+### Register Item
+`Macros: None`
+`Ran As: Player who ran /trigger get_custom_creative_items`
+`Ran At Players position`
+What Should you do? `/tellraw @p ["","- Your Addon Name","\n","\n",{"text":"- Your Item Name","color":"gold","clickEvent":{"action":"run_command","value":"function yournamespace:pathtoyouritemgivefunction"},"hoverEvent":{"action":"show_text","contents":"Cannot parse as JSON:\nYour Item NBT"}}]`
 
 ## Version System
 ### This one is Easy
