@@ -25,7 +25,7 @@ What Should you do? Not Implemented Yet
 `Ran At Players position`
 
 What Should you do?
-`/tellraw @p ["","- Your Addon Name","\n","\n",{"text":"- Your Item Name","color":"gold","clickEvent":{"action":"run_command","value":"function yournamespace:pathtoyouritemgivefunction"},"hoverEvent":{"action":"show_text","contents":"Cannot parse as JSON:\nYour Item NBT"}}]`
+`/tellraw @p ["","- Your Addon Name","\n","\n",{"text":"- Your Item Name","color":"gold","clickEvent":{"action":"run_command","value":"function yournamespace:pathtoyouritemgivefunction"},"hoverEvent":{"action":"show_text","contents":["Your Item Name","\n",{"text":"Your Item Lore","color":"dark_purple"}]}}]`
 
 ## Version System
 ### This one is Easy
