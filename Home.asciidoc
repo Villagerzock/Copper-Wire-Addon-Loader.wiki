@@ -3,3 +3,5 @@
 To Register your own Addon you'll have to create a function and name it how ever you want. I recommend calling it something like register.mcfunction.
 because of Minecrafts Datapack Limitations right now this is now just for visuals:
 `tellraw @a "- Your Addons Name"`
+if you have done that you will have to register your register.mcfunction or however you called it in the function tag #copperwireaddon:register_addon.
+Please dont do `replace:true` because that would delete all additional Addons
