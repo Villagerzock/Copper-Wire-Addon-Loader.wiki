@@ -17,6 +17,7 @@ Events are essentially function tags that will run on special Occasions
 **`Macros: playername`**
 **`Ran As: Player who Joined`**
 **`Ran At: Position of Player`**
+
 What Should you do? Not Implemented Yet
 ### Register Item
 `Macros: None`
