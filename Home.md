@@ -11,17 +11,20 @@ theres another function tag called `#copperwireaddon:enabled` this is the same a
 
 ## Events
 ### WORK IN PROGRESS
-Work in Progress mean this cant be used yet but will come in Future Versions(Expected: 3.0.1)
+Work in Progress mean some of this cant be used yet but will come in Future Versions(Expected: 3.0.1)
 Events are essentially function tags that will run on special Occasions
 ### On Player Joined Event
 **`Macros: playername`**
 **`Ran As: Player who Joined`**
 **`Ran At: Position of Player`**
+What Should you do? Not Implemented Yet
 ### Register Item
 `Macros: None`
 `Ran As: Player who ran /trigger get_custom_creative_items`
 `Ran At Players position`
-What Should you do? `/tellraw @p ["","- Your Addon Name","\n","\n",{"text":"- Your Item Name","color":"gold","clickEvent":{"action":"run_command","value":"function yournamespace:pathtoyouritemgivefunction"},"hoverEvent":{"action":"show_text","contents":"Cannot parse as JSON:\nYour Item NBT"}}]`
+
+What Should you do?
+`/tellraw @p ["","- Your Addon Name","\n","\n",{"text":"- Your Item Name","color":"gold","clickEvent":{"action":"run_command","value":"function yournamespace:pathtoyouritemgivefunction"},"hoverEvent":{"action":"show_text","contents":"Cannot parse as JSON:\nYour Item NBT"}}]`
 
 ## Version System
 ### This one is Easy
