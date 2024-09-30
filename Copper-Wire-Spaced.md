@@ -1,3 +1,6 @@
+# What is this?
+## Explanation
+This is a Addon by me Made with the Copper Wire Addon Loader you can get your own pages by creating an "Issue" and inserting a Modrinth Link to you own data pack
 # What it Adds
 ## Items
 ### Rocket MK.1
